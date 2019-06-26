@@ -1,1 +1,45 @@
-Welcome to the Knative docs status wiki!
+## Docs Team Status
+
+Below is a brief status note from each of the writers working on Knative Docs.
+
+> Are you spending a lot of time writing Knative docs? Feel free to ping your status update to Sam O'Dell
+  on Slack and she'll add it to this page.
+
+**Richie Escarez**
+
+Tech writer at Google working on Knative full-time
+
+Current areas of focus:
+* The https://knative.dev website
+* Information architecture
+
+Upcoming vacation/out of office:
+* July 4-5 (US holidays)
+* July 15-26
+* September 2 (US holiday)
+
+**Katherine Jackson**
+
+Tech writer intern working on Knative full-time for the summer
+
+Current areas of focus:
+* Creating a "Getting Started with Eventing" guide
+
+Upcoming vacation:
+* July 4-5 (US holidays)
+* September 2 (US holiday)
+
+**Sam O'Dell**
+
+Tech writer at Google working on Knative full-time + Docs WG Lead
+
+Current areas of focus:
+* Editing/approving PRs and reviewing new issues in the Docs repo
+* Updating content for each Knative release
+* Working with my intern, Katherine, on Knative Eventing docs
+* Information architecture
+
+Upcoming vacation:
+* July 4-5 (US holidays)
+* August 15-16 (travel to W/S/C conference)
+* August 29-September 2 

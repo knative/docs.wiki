@@ -20,7 +20,7 @@ Upcoming vacation/out of office:
 
 ### Katherine Jackson
 
-Tech writer intern working on Knative full-time from June - August
+Tech writer intern at Google working on Knative full-time from June - August
 
 Current areas of focus:
 * Creating a "Getting Started with Eventing" guide

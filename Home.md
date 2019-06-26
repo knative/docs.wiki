@@ -5,7 +5,7 @@ Below is a brief status note from each of the writers working on Knative Docs.
 > Are you spending a lot of time writing Knative docs? Feel free to ping your status update to Sam O'Dell
   on Slack and she'll add it to this page.
 
-**Richie Escarez**
+### Richie Escarez
 
 Tech writer at Google working on Knative full-time
 
@@ -18,7 +18,7 @@ Upcoming vacation/out of office:
 * July 15-26
 * September 2 (US holiday)
 
-**Katherine Jackson**
+### Katherine Jackson
 
 Tech writer intern working on Knative full-time for the summer
 
@@ -29,7 +29,7 @@ Upcoming vacation:
 * July 4-5 (US holidays)
 * September 2 (US holiday)
 
-**Sam O'Dell**
+### Sam O'Dell
 
 Tech writer at Google working on Knative full-time + Docs WG Lead
 

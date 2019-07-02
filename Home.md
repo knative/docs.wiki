@@ -40,6 +40,7 @@ Current areas of focus:
 * Information architecture
 
 Upcoming vacation:
+* July 3
 * July 4-5 (US holidays)
 * August 15-16 (travel to W/S/C conference)
 * August 29-September 2 

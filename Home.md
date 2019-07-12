@@ -23,7 +23,6 @@ Tech writer at Google working on Knative full-time.
 * Information architecture
 
 **Upcoming vacation/out of office:**
-* July 4-5 (US holidays)
 * July 15-26
 * September 2 (US holiday)
 

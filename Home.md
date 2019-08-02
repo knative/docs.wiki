@@ -13,7 +13,6 @@ Technical writer for Red Hat and part-time contributor to Knative.
 * OpenShift related documentation
 
 **Upcoming vacation/out of office:**
-* July 15
 
 ### Richie Escarez @richieescarez
 Tech writer at Google working on Knative full-time.
@@ -23,7 +22,6 @@ Tech writer at Google working on Knative full-time.
 * Information architecture
 
 **Upcoming vacation/out of office:**
-* July 15-26
 * September 2 (US holiday)
 
 ### Katherine Jackson @kzjackson1
@@ -34,7 +32,6 @@ Current areas of focus:
 
 **Upcoming vacation/out of office:**
 
-* July 4-5 (US holidays)
 * September 2 (US holiday)
 
 ### Sam O'Dell @samodell
@@ -47,7 +44,6 @@ Docs WG Lead + tech writer at Google working on Knative full-time.
 * Information architecture
 
 **Upcoming vacation/out of office:**
-* July 3
-* July 4-5 (US holidays)
+* August 5-9
 * August 15-16 (travel to W/S/C conference)
-* August 29-September 2 
+* August 29-September 2

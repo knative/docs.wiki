@@ -44,6 +44,5 @@ Docs WG Lead + tech writer at Google working on Knative full-time.
 * Information architecture
 
 **Upcoming vacation/out of office:**
-* August 5-9
 * August 15-16 (travel to W/S/C conference)
 * August 29-September 2

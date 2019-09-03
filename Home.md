@@ -22,7 +22,6 @@ Tech writer at Google working on Knative full-time.
 * Information architecture
 
 **Upcoming vacation/out of office:**
-* September 2 (US holiday)
 
 ### Katherine Jackson @kzjackson1
 Tech writer intern at Google working on Knative full-time from June - August.
@@ -31,8 +30,6 @@ Current areas of focus:
 * Creating a "Getting Started with Eventing" guide
 
 **Upcoming vacation/out of office:**
-
-* September 2 (US holiday)
 
 ### Sam O'Dell @samodell
 Docs WG Lead + tech writer at Google working on Knative full-time.
@@ -44,5 +41,4 @@ Docs WG Lead + tech writer at Google working on Knative full-time.
 * Information architecture
 
 **Upcoming vacation/out of office:**
-* August 15-16 (travel to W/S/C conference)
-* August 29-September 2
+* Sept. 30 - Oct. 4: Grace Hopper Conference

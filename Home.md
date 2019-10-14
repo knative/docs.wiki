@@ -20,16 +20,11 @@ Tech writer at Google working on Knative full-time.
 **Current areas of focus:**
 * The https://knative.dev website
 * Information architecture
+* Continuous improvement (New content to fill content gaps)
+* Authoring new content and editing/approving PRs and issues for new releases
 
 **Upcoming vacation/out of office:**
-
-### Katherine Jackson @kzjackson1
-Tech writer intern at Google working on Knative full-time from June - August.
-
-Current areas of focus:
-* Creating a "Getting Started with Eventing" guide
-
-**Upcoming vacation/out of office:**
+* Google tech writer conference - Oct. 14-18
 
 ### Sam O'Dell @samodell
 Docs WG Lead + tech writer at Google working on Knative full-time.
@@ -37,8 +32,7 @@ Docs WG Lead + tech writer at Google working on Knative full-time.
 **Current areas of focus:**
 * Editing/approving PRs and reviewing new issues in the Docs repo
 * Updating content for each Knative release
-* Working with my intern, Katherine, on Knative Eventing docs
 * Information architecture
 
 **Upcoming vacation/out of office:**
-* Sept. 30 - Oct. 4: Grace Hopper Conference
+* Google tech writer conference - Oct. 14-18

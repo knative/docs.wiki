@@ -20,7 +20,7 @@ Tech writer at Google working on Knative full-time.
 **Current areas of focus:**
 * The https://knative.dev website
 * Information architecture
-* Continuous improvement (New content to fill content gaps)
+* Continuous improvement (filling content gaps)
 * Authoring new content and editing/approving PRs and issues for new releases
 
 **Upcoming vacation/out of office:**

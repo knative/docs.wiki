@@ -24,7 +24,7 @@ Tech writer at Google working on Knative full-time.
 * Authoring new content and editing/approving PRs and issues for new releases
 
 **Upcoming vacation/out of office:**
-* Google tech writer conference - Oct. 14-18
+* Martin Luther King Jr. Day -- Jan. 20th
 
 ### Sam O'Dell @samodell
 Docs WG Lead + tech writer at Google working on Knative full-time.
@@ -35,4 +35,4 @@ Docs WG Lead + tech writer at Google working on Knative full-time.
 * Information architecture
 
 **Upcoming vacation/out of office:**
-* Google tech writer conference - Oct. 14-18
+* Martin Luther King Jr. Day -- Jan. 20th
